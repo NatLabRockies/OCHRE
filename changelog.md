@@ -8,6 +8,7 @@
 - Added EV and PV parsing from dedicated HPXML sections (Vehicles, Photovoltaics)
 - Narrowed Python version requirement
 - Allow flat garage roofs
+- Fixed weather time index when a time offset moves the last time steps into the next year (e.g., sub-hourly EPW files)
 
 ### OCHRE v0.9.3
 - Allow 120V (aka low power) heat pump water heaters
