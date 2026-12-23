@@ -112,7 +112,7 @@ def set_annual_index(df, start_year, offset=None, timezone=None):
         df.index = df.index + offset
         year_diff = df.index.year - start_year
         if year_diff.any():
-            df.index -= dt.timedelta(days=365) * (year_diff - start_year)
+            df.index -= dt.timedelta(days=365) * year_diff
             df = df.sort_index()
 
     if timezone is not None:
